@@ -26,7 +26,7 @@ Classic MVC on Java EE:
 
 ## Tech stack
 
-Java, J2EE (Servlets, JSP), JDBC, MySQL, JavaMail, HTML, CSS, Bootstrap, Apache Tomcat, Eclipse
+Java, J2EE (Servlets, JSP), JDBC, MySQL, JavaMail, HTML, CSS, Apache Tomcat, Eclipse
 
 ## Run it locally
 

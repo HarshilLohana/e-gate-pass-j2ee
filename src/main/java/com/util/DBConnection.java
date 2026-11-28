@@ -8,8 +8,8 @@ public class DBConnection {
 		try {
 			String driver = "com.mysql.cj.jdbc.Driver";
 			String url = "jdbc:mysql://localhost:3306/egatepass";
-			String userName = "root";
-			String password = "root";
+			String userName = System.getenv("DB_USER");
+			String password = System.getenv("DB_PASSWORD");
 			Class.forName(driver);
 			Connection con = DriverManager.getConnection(url, userName, password);
 			return con;

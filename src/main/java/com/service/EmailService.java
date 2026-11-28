@@ -13,8 +13,8 @@ import javax.mail.internet.MimeMessage;
 public class EmailService {
 	public void sendOtpForForgetPassword(String email,String otp) {
 
-        final String username = "harshillohana20@gmail.com";
-        final String password = "arlbnhfkpetmzvih";
+        final String username = System.getenv("MAIL_USERNAME");
+        final String password = System.getenv("MAIL_APP_PASSWORD");
 
         Properties prop = new Properties();
         prop.put("mail.smtp.auth", "true");
@@ -52,8 +52,8 @@ public class EmailService {
 	
 	public void sendMessageForApplyPass(long enrollmentNum,String firstName,String reason,int approve) {
 
-        final String username = "harshillohana20@gmail.com";
-        final String password = "arlbnhfkpetmzvih";
+        final String username = System.getenv("MAIL_USERNAME");
+        final String password = System.getenv("MAIL_APP_PASSWORD");
 
         Properties prop = new Properties();
         prop.put("mail.smtp.auth", "true");
